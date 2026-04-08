@@ -19,6 +19,9 @@ public:
     /// @return True if the mod is enabled successfully.
     bool enable();
 
+    /// @return True if the config is reloaded successfully.
+    bool reloadConfig();
+
     /// @return True if the mod is disabled successfully.
     bool disable();
 

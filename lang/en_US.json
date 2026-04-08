@@ -23,6 +23,15 @@
     "event.registered": "Registered event listener: {}",
     "event.unregistered": "Unregistered event listener: {}",
     "event.register_failed": "Failed to register event listener: {}",
+    "command.registered": "Registered command: {}",
+    "command.register_failed": "Failed to register command: {}",
+    "command.reload.success": "Config reloaded.",
+    "command.reload.failed": "Failed to reload config. Please check the config file.",
+    "command.reload.usage": "Usage: /redstonelimiter reload",
+    "redstone.dimension_limit_enabled": "Redstone tick limiter enabled [{}]: allow {} out of every {} ticks, phase offset {}.",
+    "redstone.dimension_limit_disabled": "Redstone tick limiter disabled [{}]. Vanilla redstone timing is in effect.",
+    "redstone.dimension_limit_unlimited": "Redstone tick limiter is effectively disabled [{}]; current settings match vanilla timing.",
+    "redstone.dimension_limit_fully_blocked": "Redstone tick limiter enabled [{}]; current settings block all redstone ticks in this dimension.",
     "example.player_join_log": "[Example] Player joined: {}",
     "example.player_join_welcome": "[Example] Welcome to the server, {}!"
 }

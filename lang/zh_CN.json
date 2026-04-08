@@ -23,6 +23,15 @@
     "event.registered": "已注册事件监听: {}",
     "event.unregistered": "已注销事件监听: {}",
     "event.register_failed": "注册事件监听失败: {}",
+    "command.registered": "已注册命令: {}",
+    "command.register_failed": "注册命令失败: {}",
+    "command.reload.success": "配置已重新加载。",
+    "command.reload.failed": "重新加载配置失败，请检查配置文件。",
+    "command.reload.usage": "用法: /redstonelimiter reload",
+    "redstone.dimension_limit_enabled": "红石刻控制已启用 [{}]: 每 {} / {} 刻放行，相位偏移 {}。",
+    "redstone.dimension_limit_disabled": "红石刻控制已关闭 [{}]，红石按原版频率运行。",
+    "redstone.dimension_limit_unlimited": "红石刻控制未生效 [{}]，当前配置等同于原版频率运行。",
+    "redstone.dimension_limit_fully_blocked": "红石刻控制已启用 [{}]，当前配置会阻止该维度全部红石刻。",
     "example.player_join_log": "[示例] 玩家加入: {}",
     "example.player_join_welcome": "[示例] 欢迎来到服务器，{}！"
 }
